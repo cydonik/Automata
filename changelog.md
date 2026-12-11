@@ -1,3 +1,20 @@
+# 1.3
+- **Added Create: Coasters Simulated**
+- **Added Create: Tracks+**
+- **Added Create: Blocks & Bogies**
+- **Added Create: Train Perspective**
+- Added Sticky Enchanting Lapis
+- Updated to Neoforge 21.1.265
+- Updated default Essential Mod config
+- Updated 43 Mods
+- Fixed issue with Tradeworks where it wouldn't have a Pale Oak Shelf
+- Configed HMI to blacklist all new added Create addons
+- Configed WATUT to disable 'showItemsBeingTransferred'
+- Configed Horseman to disable the Stats menu
+- Configed Horseman to disable the horse going see-thru
+- Configed Amendments to disable the water treading animation
+- Removed leftover FancyMenu config file
+
 # 1.2.1
 - Added Rebind Narrator
 - Updated 19 Mods
