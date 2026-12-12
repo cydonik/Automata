@@ -1,3 +1,14 @@
+# 1.3.1
+- Updated Chloride to fix the issue with Keybinds resetting
+  - If you were affected by the issue, please refer to the fix at the top of the previous changelog
+- Updated Default options & keybinds
+- Updated 3 Mods
+- Configed Sodium to fix the issue where Beds would be broken in the players hand
+- Configed Particular to disable rainbows
+- Configed Particular to disable the update notice
+- Configed Amendments to disable water treading entirely
+- Removed Yeetus Experimentus (defunct)
+
 # 1.3
 - **Added Create: Coasters Simulated**
 - **Added Create: Tracks+**
