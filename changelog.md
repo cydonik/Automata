@@ -1,3 +1,20 @@
+# 1.3.2
+- Added 5 Splashes
+- **Added Natures Compass**
+- **Added Punchy Moves**
+- Added Veil (temporarily)
+- Updated 20 Mods
+- Updated Default Keybinds
+- **Configed Modular Backpacks to Increase the default size from 12 slots to 18**, but disabled the studded pouch and nerfed the latched pouch slots from 12 to 9
+- Configed Modular Backpacks to disallow using an elytra as a module, and re-enabled 1 module, disabled 2 modules
+- Configed Chloride to set Chunk fade in to fast and hide JEI menu unless its being used
+- Configed Paxi to load VB Backported OST resourcepack by default
+- Configed Natures Compass to disallow finding Mushroom Fields & The Deep Dark
+- Revised License
+- Removed Reese's Sodium Options (defunct)
+- Removed Detailed Animations (defunct)
+- Removed Not Enough Animations (defunct)
+
 # 1.3.1
 - Updated Chloride to fix the issue with Keybinds resetting
   - If you were affected by the issue, please refer to the fix at the top of the previous changelog
