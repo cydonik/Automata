@@ -1,3 +1,10 @@
+# 1.3.3
+- Added Superflat World No Slimes
+- Added Delete Worlds to Trash
+- Updated 16 Mods
+- Removed Veil (Sable now bundles the updated version)
+- Removed Watut & its dependency
+
 # 1.3.2
 - Added 5 Splashes
 - **Added Natures Compass**
